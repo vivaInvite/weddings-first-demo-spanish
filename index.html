@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/favicon-96x96.png" sizes="96x96" type="image/png">
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+    <link rel="shortcut icon" href="./img/favicon.ico">
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" sizes="180x180">
+    <link rel="manifest" href="./img/site.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Demo Bodas</title>
+</head>
+<body>
+<section class="full-width-bg" style="position: relative; background-image: url('./img/img_wedding/wedding_retail.jpg'); background-size: cover; background-position: center; height: 100vh;">
+    <div style="position: absolute; inset: 0; background-color: rgba(0,0,0,0.4);"></div>
+    <div class="d-flex flex-column justify-content-center align-items-center h-100 text-center" style="position: relative; z-index: 1;">
+        <h1 class="display-2 fw-bold text-white text-uppercase ">Sé partícipe de nuestro día</h1>
+        <h2 class="display-6 text-white text-uppercase ">Enlace de Ana & Javier</h2>
+    </div>
+</section>
+<section id="married">
+    <div class="py-5 bg-white">
+        <div class="container g-5">
+            <div class="row g-3 align-items-center justify-content-between">
+                <div class="col-12">
+                    <h2 class="display-5 text-center mb-4">¡Nos casamos!</h2>
+                </div>
+                <div class="col-12 col-md-5 ">
+                    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="square-image-container">
+                                <img src="./img/img_wedding/wedding_3.jpg" class="d-block w-100" alt="fotos de la demo boda" class="img-fluid rounded-4">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="square-image-container">
+                                <img src="./img/img_wedding/wedding_1.jpg" class="d-block w-100" alt="fotos de la demo boda" class="img-fluid rounded-4">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="square-image-container">
+                                <img src="./img/img_wedding/wedding_4.jpg" class="d-block w-100" alt="fotos de la demo boda" class="img-fluid rounded-4">
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+                </div>
+                <div class="col-12 col-md-6 p-0">
+                    <p class="fs-5">
+                        Después de tantas aventuras juntos hemos decidido dar el “sí, quiero”.
+                        Queremos que formes parte de este día tan especial y lo celebres con nosotros a lo grande.
+                        Apunta la fecha, guarda tu mejor sonrisa y ven con ganas de pasarlo genial.
+                    </p>
+                    <p class="fs-5 fw-bold">
+                        💍 ¡Te esperamos en nuestra boda!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-5 bg-primary" id="menu">
+    <div class="container g-5">
+        <div class="row g-3">
+            <div class="col-12 col-md-4">
+                <div class="card slide-left h-100 border-0 p-4 rounded-4 bg-white">
+                    <div class="header border-0 bg-white">
+                        <h3 class="card-title">Lugar y fecha</h3>
+                    </div>
+                    <div class="card-body border-0 rounded-0 ">
+                        <p class="fs-6">
+                            Fecha: <strong>20 de agosto de 2027</strong>
+                        </p>
+                        <p class="fs-6">
+                            <a href="#detalles" class="fs-6 link-underline link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2">Confirma tu asistencia aquí.</a>
+                        </p>
+                        <p class=" fs-6">
+                            La <strong>ubicación</strong>  será en una finca rústica, puedes consultar el lugar exacto
+                           <a href="#detalles" class="fs-6 link-underline link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2">aquí.</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card fade h-100 border-0 p-4 rounded-4 bg-white">
+                    <div class="header border-0 bg-white">
+                        <h3 class="card-title">Opciones de menú</h3>
+                    </div>
+                    <div class="card-body border-0 rounded-0 ">
+                        <p class="animation-bounce">
+                            <button class="link-style" data-bs-toggle="modal" data-bs-target="#generalMenuModal">Menú general</button>
+                        </p>
+                        <p class="animation-bounce">
+                            <button class="link-style" data-bs-toggle="modal" data-bs-target="#veggieMenuModal">Menú vegetariano</button>
+                        </p>
+                        <p class="animation-bounce">
+                            <button class="link-style" data-bs-toggle="modal" data-bs-target="#childrenMenuModal">Menú para niños</button>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card slide-right h-100 border-0 p-4 rounded-4 bg-white">
+                    <div class="header border-0 bg-white">
+                        <h3 class="card-title">Detalles de la celebración</h3>
+                    </div>
+                    <div class="card-body border-0 rounded-0 ">
+                        <p class="fs-6">
+                            Habrá un autobús que saldrá desde el centro de la ciudad a las 16:00 horas.
+                        </p>
+                        <p class="fs-6">
+                            La ceremonia comenzará a las 17:30 horas.
+                        </p>
+                        <p class="fs-6">
+                            Si quieres regalarnos algo cualquier detalle nos encantará, y si aún no tienes 
+                            una idea te dejamos una lista de sugerencias
+                            <button class="link-style" data-bs-toggle="modal" data-bs-target="#giftsModal">aquí.</button>
+                        </p>
+                    </div>
+                </div>
+            </div>
+                <div class="modal fade p-4 border-0 p-4" id="giftsModal" tabindex="-1" aria-labelledby="giftsModalLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered p-4">
+                        <div class="modal-content rounded-4">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title" id="giftsModalLabel">Lista de regalos</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Cubertería completa
+                                <a href="#" target="_blank" class="btn btn-sm rounded-pill btn-primary text-white">Comprar</a>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Thermomix o robot de cocina
+                                <a href="#" target="_blank" class="btn btn-sm rounded-pill btn-primary text-white">Comprar</a>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Juego de sábanas de alta calidad
+                                <a href="#" target="_blank" class="btn btn-sm rounded-pill btn-primary text-white">Comprar</a>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Set de ollas y cazuelas
+                                <a href="#" target="_blank" class="btn btn-sm rounded-pill btn-primary text-white">Comprar</a>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Vajilla elegante
+                                <a href="#" target="_blank" class="btn btn-sm rounded-pill btn-primary text-white">Comprar</a>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Set de copas de cristal
+                                <a href="#" target="_blank" class="btn btn-sm rounded-pill btn-primary text-white">Comprar</a>
+                            </li>
+                            </ul>
+                        </div>
+                        <div class="modal-footer border-0">
+                            <p class="fs-6 fw-bold">
+                                Recuerda que lo más importante es tu presencia, los regalos son solo una forma de celebrar y totalmente opcionales
+                            </p>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </div>
+</section>
+<!-- Sección detalles -->
+<section class="py-5 bg-body-tertiary" id="detalles">
+    <div class="container">
+        <div class="row g-4 justify-content-center">
+            <div class="col-12">
+                <h2 class="display-5 text-center mb-4 ">Ubicación y confirmación de asistencia</h2>
+            </div>
+            <div class="col-md-6 ">
+                <p class="fs-5">
+                    <i class="fa-brands fa-square-whatsapp bg-white text-primary fa-xl me-1"></i>
+                    Confirmanos tu asistencia mediante  
+                    <a href="https://wa.me/1234567890" class="text-decoration-underline">whatsapp</a>
+                    o danos un toque, somos família y amigos, y ¡te queremos tener con nosotros ese día!
+                </p>
+                <p class="fs-5">📅 Fecha: 20 de agosto de 2027</p>
+                <p class="fs-5">⏰ Hora ceremonia: 17:30</p>
+                <p class="fs-5">⏰ Celebración: 19:00</p>
+            </div>
+            <div class="col-md-6 ">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2938.455511437353!2d0.9221751765110887!3d42.566853222011325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a8a0439424b7e3%3A0xec5b0ad0c3170aec!2sParque%20Nacional%20de%20Aig%C3%BCestortes%20y%20Lago%20de%20San%20Mauricio!5e0!3m2!1ses!2ses!4v1755366818235!5m2!1ses!2ses" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- MODALS DE MENU -->
+ <!-- Modal -->
+<div class="modal fade" id="generalMenuModal" tabindex="-1" aria-labelledby="generalMenuModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content rounded-4">
+      <div class="modal-header border-0 text-center">
+        <h5 class="modal-title fw-bold" id="generalMenuModalLabel">Menú General - Boda</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body text-center">
+
+        <!-- APERITIVOS -->
+        <h6 class="fw-bold text-uppercase">Aperitivos de Bienvenida</h6>
+        <ul>
+          <li>Jamón ibérico al corte y pan de cristal con tomate</li>
+          <li>Mini tartar de salmón con aguacate</li>
+          <li>Croquetas caseras de jamón y boletus</li>
+          <li>Mini brochetas de langostino con salsa thai</li>
+          <li>Vasito de gazpacho andaluz con virutas de jamón</li>
+          <li>Selección de quesos nacionales con frutos secos</li>
+        </ul>
+
+        <!-- ENTRANTES -->
+        <h6 class="fw-bold text-uppercase mt-3">Entrantes</h6>
+        <ul>
+          <li>Ensalada de bogavante con vinagreta de cítricos</li>
+          <li>Crema ligera de marisco con crujiente de hojaldre</li>
+        </ul>
+
+        <!-- PRINCIPALES -->
+        <h6 class="fw-bold text-uppercase mt-3">Plato Principal</h6>
+        <ul>
+          <li><strong>Pescado:</strong> Lomo de lubina al horno con verduritas salteadas y emulsión de lima</li>
+          <li><strong>Carne:</strong> Solomillo de ternera al foie con salsa de Oporto y patatas gratinadas</li>
+        </ul>
+
+        <!-- SORBETE -->
+        <h6 class="fw-bold text-uppercase mt-3">Sorbete</h6>
+        <ul>
+          <li>Sorbete de limón al cava</li>
+        </ul>
+
+        <!-- POSTRE -->
+        <h6 class="fw-bold text-uppercase mt-3">Postre</h6>
+        <ul>
+          <li>Tarta nupcial de tres chocolates</li>
+          <li>Helado artesanal de vainilla de Madagascar</li>
+          <li>Café e infusiones</li>
+        </ul>
+
+        <!-- BODEGA -->
+        <h6 class="fw-bold text-uppercase mt-3">Bodega</h6>
+        <ul>
+          <li>Vino blanco D.O. Rías Baixas</li>
+          <li>Vino tinto crianza D.O. Rioja</li>
+          <li>Cava brut nature</li>
+          <li>Cervezas, refrescos y aguas minerales</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+</div>
+<!-- veggie -->
+ <div class="modal fade" id="veggieMenuModal" tabindex="-1" aria-labelledby="veggieMenuModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content rounded-4">
+      <div class="modal-header border-0 text-center">
+        <h5 class="modal-title fw-bold" id="veggieMenuModalLabel">Menú Vegetariano - Boda</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body text-center">
+
+        <!-- APERITIVOS -->
+        <h6 class="fw-bold text-uppercase">Aperitivos de Bienvenida</h6>
+        <ul>
+          <li>Mini brochetas caprese (tomate cherry, mozzarella y albahaca)</li>
+          <li>Hummus con crudités de verduras frescas</li>
+          <li>Empanadillas de espinacas y queso feta</li>
+          <li>Mini tostadas con guacamole y pico de gallo</li>
+          <li>Croquetas de setas variadas</li>
+          <li>Selección de quesos artesanos con mermeladas caseras</li>
+        </ul>
+
+        <!-- ENTRANTES -->
+        <h6 class="fw-bold text-uppercase mt-3">Entrantes</h6>
+        <ul>
+          <li>Ensalada templada de quinoa, calabaza asada y granada</li>
+          <li>Crema de calabacín y puerros con virutas de parmesano</li>
+        </ul>
+
+        <!-- PRINCIPALES -->
+        <h6 class="fw-bold text-uppercase mt-3">Plato Principal</h6>
+        <ul>
+          <li>Lasaña de verduras gratinada con bechamel ligera</li>
+          <li>Milhojas de berenjena, tomate y mozzarella fresca con pesto de albahaca</li>
+        </ul>
+
+        <!-- SORBETE -->
+        <h6 class="fw-bold text-uppercase mt-3">Sorbete</h6>
+        <ul>
+          <li>Sorbete de mango al cava</li>
+        </ul>
+
+        <!-- POSTRE -->
+        <h6 class="fw-bold text-uppercase mt-3">Postre</h6>
+        <ul>
+          <li>Tarta nupcial de frutos rojos</li>
+          <li>Helado artesanal de chocolate negro</li>
+          <li>Café e infusiones</li>
+        </ul>
+
+        <!-- BODEGA -->
+        <h6 class="fw-bold text-uppercase mt-3">Bodega</h6>
+        <ul>
+          <li>Vino blanco ecológico D.O. Rueda</li>
+          <li>Vino tinto joven D.O. Ribera del Duero</li>
+          <li>Cava brut nature</li>
+          <li>Cervezas, refrescos y aguas minerales</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- childrens -->
+ <div class="modal fade" id="childrenMenuModal" tabindex="-1" aria-labelledby="childrenMenuModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-md modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header text-center border-0">
+        <h5 class="modal-title fw-bold" id="childrenMenuModalLabel">Menú Infantil - Boda</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body text-center">
+
+        <!-- ENTRANTE -->
+        <h6 class="fw-bold text-uppercase">Entrante</h6>
+        <ul>
+          <li>Macarrones a la boloñesa</li>
+        </ul>
+
+        <!-- PRINCIPAL -->
+        <h6 class="fw-bold text-uppercase mt-3">Plato Principal</h6>
+        <ul>
+          <li>Escalope de pollo empanado con patatas fritas</li>
+        </ul>
+
+        <!-- POSTRE -->
+        <h6 class="fw-bold text-uppercase mt-3">Postre</h6>
+        <ul>
+          <li>Helado de vainilla y chocolate</li>
+        </ul>
+
+        <!-- BEBIDA -->
+        <h6 class="fw-bold text-uppercase mt-3">Bebida</h6>
+        <ul>
+          <li>Refrescos y agua mineral</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer -->
+<footer class="py-5 bg-primary text-white text-center">
+    <p class="mb-0">© 2025 Demo Boda. Creado por VivaInvite</p>
+    <p>Sígueme en: 
+        <a href="https://www.instagram.com/vivainvite/" target="_blank" class="text-white text-decoration-underline">Instagram <i class="fa-brands fa-instagram fa-xl"></i></a>, 
+        <a href="https://www.facebook.com/vivainvite" target="_blank" class="text-white text-decoration-underline">Facebook <i class="fa-brands fa-facebook fa-xl"></i></a>
+    </p>
+</footer>
+</body>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</html>

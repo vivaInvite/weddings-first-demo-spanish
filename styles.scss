@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@400;700&display=swap');
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  src: url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+}
+:root {
+  --font-title: 'Playfair Display', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+}
+
+$headings-font-family:var(--font-title);
+$font-family-base: var(--font-body);
+
+body, html {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container-fluid {
+  width: 100% !important;
+  padding: 0 !important;
+}
+.full-width-bg {
+  width: 100%;
+  min-width: 100%;
+}
+ul {
+  list-style-type: none;
+}
+$primary: #7d8d9e;
+
+@import 'node_modules/bootstrap/scss/bootstrap';
+
+.animation-bounce {
+  transition: transform 0.5s ease;
+  text-decoration: none;
+}
+
+.animation-bounce:hover {
+  animation: bounce 0.8s;
+}
+
+/* Animación de rebote */
+@keyframes bounce {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(-8px); }
+  50%  { transform: translateY(0); }
+  70%  { transform: translateY(-4px); }
+  100% { transform: translateY(0); }
+}
+
+/* Contenedor cuadrado */
+.square-image-container {
+  position: relative;
+  width: 100%;
+  padding-top: 100%; /* mantiene el cuadrado (alto = ancho) */
+  overflow: hidden;
+  border-radius: 0.5rem; /* opcional, esquinas redondeadas tipo Bootstrap */
+}
+
+/* Imagen dentro del contenedor */
+.square-image-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* recorta sin deformar */
+  object-position: center;
+}
+
+/* Animaciones */
+@keyframes slide-in-left {
+  0% { opacity: 0; transform: translateX(-50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slide-in-right {
+  0% { opacity: 0; transform: translateX(50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fade-in {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* Clases de animación pero sin ejecutarlas todavía */
+.card.slide-left, .card.slide-right, .card.fade {
+  opacity: 0;
+  transform: translateX(0);
+}
+
+/* Animación activa */
+.card.animate-left {
+  animation: slide-in-left 0.9s ease forwards;
+}
+
+.card.animate-right {
+  animation: slide-in-right 0.9s ease forwards;
+}
+
+.card.animate-fade {
+  animation: fade-in 0.9s ease forwards;
+}
+
+/* Desactivar animaciones en pantallas pequeñas */
+@media (max-width: 767.98px) {
+  .card.animate-left,
+  .card.animate-right,
+  .card.animate-fade {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.link-style {
+  background: none;       /* quitar fondo */
+  border: none;           /* quitar borde */
+  padding: 0;             /* quitar padding */
+  font: inherit;          /* heredar fuente y tamaño */
+  color: $primary;         /* color de enlace (Bootstrap primary) */
+  text-decoration: underline; /* subrayado si quieres */
+  cursor: pointer;        /* que se vea clicable */
+}
+
+.link-style:hover {
+  text-decoration: none; /* o algún efecto hover */
+}
+
+
+
+
